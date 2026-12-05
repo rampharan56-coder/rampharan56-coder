@@ -3,9 +3,17 @@
 **University Student & Software Developer**  
 Focused on building solid foundations in systems programming, algorithms, and database applications using C and C++.
 
-[[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white]](https://github.com/rampharan56-coder)
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://linkedin.com/in/your-linkedin)
-[[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white]](mailto:your-email@example.com)
+<p align="left">
+  <a href="https://github.com/rampharan56-coder">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ## About Me
 
@@ -16,15 +24,19 @@ Focused on building solid foundations in systems programming, algorithms, and da
 
 ## Tech Stack
 
-**Languages**  
-[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black]
-[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white]
-[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white]
+**Languages**
+<p align="left">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
-**Tools & Workflow**  
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
-[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white]
-[https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white]
+**Tools & Workflow**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
 ## Featured Projects
 
@@ -38,6 +50,6 @@ Focused on building solid foundations in systems programming, algorithms, and da
 ## GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rampharan56-coder&show_icons=true&theme=transparent&hide_border=true" alt="Pharan Ram's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rampharan56-coder&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rampharan56-coder&show_icons=true&theme=transparent&hide_border=true" alt="Pharan Ram's GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rampharan56-coder&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="165" />
 </p>
